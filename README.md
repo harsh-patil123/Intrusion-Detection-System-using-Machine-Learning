@@ -496,5 +496,3 @@ For issues or questions:
 Built with ❤️ for network security
 
 Last Updated: May 2026
-#   I n t r u s i o n - D e t e c t i o n - S y s t e m - u s i n g - M a c h i n e - L e a r n i n g  
- 
